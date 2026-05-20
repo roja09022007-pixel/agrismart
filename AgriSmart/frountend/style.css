@@ -1,0 +1,172 @@
+/* ================= GLOBAL STYLES ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5fff5;
+    color: #222;
+}
+
+/* ================= NAVBAR ================= */
+
+nav {
+    width: 100%;
+    padding: 20px 60px;
+
+    background-color: #0b7a33;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 32px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffe066;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero {
+    height: 85vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+.hero-content h2 {
+    font-size: 60px;
+    color: #0b7a33;
+
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+}
+
+.hero-content button {
+    padding: 15px 40px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: #0b7a33;
+    color: white;
+
+    font-size: 18px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.hero-content button:hover {
+    background-color: #095d27;
+}
+
+/* ================= FEATURES SECTION ================= */
+
+.features {
+    width: 100%;
+
+    padding: 60px;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 30px;
+}
+
+.feature-card {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h3 {
+    color: #0b7a33;
+
+    margin-bottom: 15px;
+
+    font-size: 24px;
+}
+
+.feature-card p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    background-color: #0b7a33;
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 40px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    .features {
+        padding: 30px;
+    }
+
+}

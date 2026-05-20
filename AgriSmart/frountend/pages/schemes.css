@@ -1,0 +1,119 @@
+/* ================= GLOBAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= BODY ================= */
+
+body {
+    background-color: #f5fff5;
+
+    padding: 40px;
+}
+
+/* ================= HEADER ================= */
+
+header {
+    text-align: center;
+
+    margin-bottom: 50px;
+}
+
+header h1 {
+    color: #0b7a33;
+
+    font-size: 45px;
+
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 20px;
+}
+
+/* ================= SCHEMES GRID ================= */
+
+.schemes-container {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+
+    gap: 30px;
+}
+
+/* ================= CARD ================= */
+
+.scheme-card {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s;
+}
+
+.scheme-card:hover {
+    transform: translateY(-5px);
+}
+
+/* ================= CARD TITLE ================= */
+
+.scheme-card h2 {
+    color: #0b7a33;
+
+    margin-bottom: 20px;
+
+    font-size: 26px;
+}
+
+/* ================= DESCRIPTION ================= */
+
+.scheme-card p {
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+/* ================= BUTTON ================= */
+
+.scheme-card a {
+    text-decoration: none;
+
+    background-color: #0b7a33;
+    color: white;
+
+    padding: 12px 22px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.scheme-card a:hover {
+    background-color: #095d27;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 35px;
+    }
+
+}
